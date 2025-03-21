@@ -43,7 +43,25 @@ Transformerモデルについて考える
 
 ![image](https://github.com/user-attachments/assets/3c966a6b-83b8-425b-a2fd-f3512b654883)
 
+分母に+1するだけで、合計1に割り振る制約がなくなる→expが非常に小さい時に、全体に0の重みを割当てることが出来るようになる。
+
 ![image](https://github.com/user-attachments/assets/f4b1528a-6aa9-4803-b69f-44a07909d5fa)
 
+## 分析スコープを層全体まで拡大
+FFNはパラメータに知識を記憶して、単語表現に意味を追加している。
+![image](https://github.com/user-attachments/assets/5fc307c7-9524-4e29-8f9e-7d9da3e58f45)
+W'は後ろから注目することが出来る→FFNも混ぜ合わせに寄与
+![image](https://github.com/user-attachments/assets/ce5883c5-7225-4ae3-a0f2-367f1a96ba44)
+
+FFNは中に存在している。
+最終的にベクトル和という形に表現することになる。
+→ノルムにより、どこからどこまで混ぜ合わせが起きているかを計測する
+![image](https://github.com/user-attachments/assets/556dc89e-76a6-4810-a975-4bd38dac15a7)
+
+特に混ぜ合わせが増幅したペアを確認すると、大方7カテゴリの特徴的なカテゴリが出来た。
+レイヤごとに挙動が異なる。
+FR/ARはランダムにとってきた。
+FFNは特徴的な合成をしていそう。→サブワードのような表層的な言葉のつながりをみてる。後半になると、意味的に関係を持つペアにアテンションが掛かり易くなる。
+![image](https://github.com/user-attachments/assets/06b6bd84-ee92-4a2b-ad7c-20a87d14246d)
 
 
