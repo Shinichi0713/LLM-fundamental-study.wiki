@@ -30,7 +30,7 @@ Sequence PackingはUnpaddingと併用される技術であり、モデルの計�
 
 ![image](https://github.com/user-attachments/assets/76bc77be-b3b6-4e26-9e74-c5d9e80cafcd)
 
-![参考サイト: unpadding](https://zenn.dev/bilzard/articles/unpadding-removing-padding-token-in-bert-training)
+[参考サイト: unpadding](https://zenn.dev/bilzard/articles/unpadding-removing-padding-token-in-bert-training)
 
 #### Alternating Attention
 Alternating Attentionは注意機構(Attention)を「グローバル」と「ローカル」の2種類に分け、交互に切り替えて計算コストを削減する技術です。  
