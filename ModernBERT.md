@@ -75,7 +75,10 @@ print(unpadded_sequence)
 ```
 
 ![image](https://github.com/user-attachments/assets/be9762ed-c979-4448-bb99-7fbc8c4b99fb)
+Sequence Packingは、可変長のシーケンスを一つのバッチにまとめるためのプロセスです。  
+特にRecurrent Neural Networks（RNNs）やLong Short-Term Memory（LSTM）ネットワークのようなシーケンスモデルでは、可変長のシーケンスを扱うことが一般的です。  
 - FlashAttentionの利用: FlashAttention内でpad tokenが最小限のみ付加されるようにデータの渡し方を最適化
+
 ![image](https://github.com/user-attachments/assets/bc3e68c0-d786-4542-8848-565221d4718d)
 
 ![image](https://github.com/user-attachments/assets/3117aba6-9482-49fb-a117-287b69655f81)
