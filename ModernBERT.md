@@ -58,4 +58,5 @@ ModernBERTではグローバルアテンション用とローカルアテンシ�
 - FlashAttentionの利用: FlashAttention内でpad tokenが最小限のみ付加されるようにデータの渡し方を最適化
 ![image](https://github.com/user-attachments/assets/bc3e68c0-d786-4542-8848-565221d4718d)
 
+![image](https://github.com/user-attachments/assets/3117aba6-9482-49fb-a117-287b69655f81)
 
