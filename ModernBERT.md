@@ -53,7 +53,27 @@ ModernBERTではグローバルアテンション用とローカルアテンシ�
 #### UnpaddingとSequence Packing
 背景は、padding tokenには意味ないけど、代替文章の半分程度がpadding tokenだった。  
 改善の方針：  
-- Unpaddingを明示的に行うBlock: Embedding, Linear, LayerNorm, Addなどはbatchの次元とtokenの次元を混ぜても影響を受けない → unpadding(後述)の適用
+- Unpaddingを明示的に行うBlock: Embedding, Linear, LayerNorm, Addなどはbatchの次元とtokenの次元を混ぜても影響を受けない → unpadding(後述)の適用  
+ディープラーニングモデルに入力するシーケンスデータは、通常、同じ長さに揃える必要があります。これを実現するために、短いシーケンスにはパディング（通常はゼロや特定のトークン）を追加して、長さを揃えます。モデルの出力や中間層の出力に対しても同様にパディングが施されることがあります。  
+Unpaddingは、モデルの出力からこれらのパディングを取り除き、元のシーケンスの長さに戻すプロセスです。これにより、後続の処理や評価が正確に行えるようになります。  
+
+```python
+import numpy as np
+
+# パディングされたシーケンス
+padded_sequence = [
+    [1, 2, 3, 0, 0],
+    [4, 5, 0, 0, 0],
+    [6, 7, 8, 9, 0]
+]
+
+# パディングを取り除く
+unpadded_sequence = [list(filter(lambda x: x != 0, seq)) for seq in padded_sequence]
+
+print(unpadded_sequence)
+# 出力: [[1, 2, 3], [4, 5], [6, 7, 8, 9]]
+```
+
 ![image](https://github.com/user-attachments/assets/be9762ed-c979-4448-bb99-7fbc8c4b99fb)
 - FlashAttentionの利用: FlashAttention内でpad tokenが最小限のみ付加されるようにデータの渡し方を最適化
 ![image](https://github.com/user-attachments/assets/bc3e68c0-d786-4542-8848-565221d4718d)
