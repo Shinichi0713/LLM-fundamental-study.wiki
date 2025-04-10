@@ -49,4 +49,13 @@ Flash Attentionは注意機構を計算する際のメモリと計算効率を�
 
 ModernBERTではグローバルアテンション用とローカルアテンション用を採用しており、メモリ使用量を大幅に削減し、計算速度を向上させています。  
 
+## メモ
+#### UnpaddingとSequence Packing
+背景は、padding tokenには意味ないけど、代替文章の半分程度がpadding tokenだった。  
+改善の方針：  
+- Unpaddingを明示的に行うBlock: Embedding, Linear, LayerNorm, Addなどはbatchの次元とtokenの次元を混ぜても影響を受けない → unpadding(後述)の適用
+![image](https://github.com/user-attachments/assets/be9762ed-c979-4448-bb99-7fbc8c4b99fb)
+- FlashAttentionの利用: FlashAttention内でpad tokenが最小限のみ付加されるようにデータの渡し方を最適化
+![image](https://github.com/user-attachments/assets/bc3e68c0-d786-4542-8848-565221d4718d)
+
 
