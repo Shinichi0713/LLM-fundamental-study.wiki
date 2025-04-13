@@ -11,17 +11,20 @@ Flash Attentionは計算の内容自体は元のSDPAと同じ。だけど、計�
 > In practice, there is currently absolutely no reason to not use Flash Attention if available. The algorithm gives mathematically the same outputs, and is both faster and more memory-efficient.
 ということで、使える状況であれば使うべき。(出力に変化はないので)
 
+
+## attention machanizm
 Flash Attentionは、長いSequenceでのTransformer学習ができるようにするという目的で提案された手法で、従来のAttention方法での以下のような問題を解決しようししています。  
 長いSequenceでの学習が難しい
 長い処理のためにBatchSizeを減らすと学習時間が長くなる  
 指摘しているのは、Qeury x Key のマトリクス計算の部分で、N x N サイズの計算の際、GPUでのデータやりとりが上記の問題の原因になっていると説明  
 着眼点：IO Awarenessの観点より、GPUとSRAM間のやり取りを加速化することで、計算効率の向上と、高速化を実現する技術。  
 
-<img src="https://github.com/user-attachments/assets/2f0fef02-41b9-482b-9b13-d4a0ac4f8d56" alt="代替テキスト" width="600">
+<img src="https://github.com/user-attachments/assets/2f0fef02-41b9-482b-9b13-d4a0ac4f8d56" alt="代替テキスト" width="600">  
 1. Query x KeyとValueの計算を複数のBlockに分割。
 2. 実際の計算処理は速度の速いSRAMで行う。(こういう計算処理をTiling)
 
-
+処理の流れは以下の絵が分かり易い。  
+KeyとQueryを対応するブロックを取り出しながら、積算をSRMで算出させるイメージ。  
 ![image](https://github.com/user-attachments/assets/963506c8-86d1-42cb-a02e-18e5e3e6634f)
 
 
@@ -30,14 +33,20 @@ Flash Attentionは、長いSequenceでのTransformer学習ができるように�
 
 >Tiling：データや画面を効率的に分割して処理する技術を指します。例えば、グラフィックス処理やメモリ管理において、データを小さなブロック（タイル）に分割して処理することで、効率を向上させる手法が「Tiling」として知られています。
 
-## attention machanizm
+## Flash Attentionを使うことの出来る条件
 
-![image](https://github.com/user-attachments/assets/117c7483-4510-4b2f-a3a7-258fb972c2b0)
+- データ形式として、ffloat16 and bfloat16を使うこと。
+- Cuda Device Propertyが対象であること。
+- Maskを使わないこと。(Triangular Matrixは可能)
 
+## 効果
+効果は参考サイトの結果を引用したもの。  
+#### Normal Attention VS Flash Attention
 
-
-
-
+| Attention Type    | VRAM at Start | Sequence Length | Output Text Length | Computation Time (sec) | VRAM at End | VRAM Difference |
+|-------------------|---------------|-----------------|---------------------|-------------------------|-------------|-----------------|
+| Normal Attention  | 12.62 GB      | 1024            | 506                 | 400.2                   | 13.06 GB    | 0.44 GB         |
+| Flash Attention   | 12.62 GB      | 1024            | 506                 | 333.5                   | 12.93 GB    | 0.31 GB         |
 
 
 
