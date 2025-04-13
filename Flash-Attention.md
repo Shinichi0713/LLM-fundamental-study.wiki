@@ -17,13 +17,13 @@ Flash Attentionは、長いSequenceでのTransformer学習ができるように�
 指摘しているのは、Qeury x Key のマトリクス計算の部分で、N x N サイズの計算の際、GPUでのデータやりとりが上記の問題の原因になっていると説明  
 着眼点：IO Awarenessの観点より、GPUとSRAM間のやり取りを加速化することで、計算効率の向上と、高速化を実現する技術。  
 
-![image](https://github.com/user-attachments/assets/2f0fef02-41b9-482b-9b13-d4a0ac4f8d56)
+<img src="https://github.com/user-attachments/assets/2f0fef02-41b9-482b-9b13-d4a0ac4f8d56" alt="代替テキスト" width="800">
 1. Query x KeyとValueの計算を複数のBlockに分割。
 2. 実際の計算処理は速度の速いSRAMで行う。(こういう計算処理をTiling)
 
 
 ![image](https://github.com/user-attachments/assets/963506c8-86d1-42cb-a02e-18e5e3e6634f)
-<img src="https://github.com/user-attachments/assets/963506c8-86d1-42cb-a02e-18e5e3e6634f" alt="代替テキスト" width="400">
+
 
 >IO Awareness（Input/Output Awareness）は、特にコンピュータサイエンスや機械学習の分野で、データの入出力に関連する効率性を考慮した設計やアルゴリズム。
 たとえば、GPUとメモリ間のデータ転送を最適化することで、計算速度を向上させる技術が含まれます。
