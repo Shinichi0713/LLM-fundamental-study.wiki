@@ -23,7 +23,7 @@ Flash Attentionは、長いSequenceでのTransformer学習ができるように�
 
 
 ![image](https://github.com/user-attachments/assets/963506c8-86d1-42cb-a02e-18e5e3e6634f)
-<img src="[画像URL](https://github.com/user-attachments/assets/963506c8-86d1-42cb-a02e-18e5e3e6634f)" alt="代替テキスト" width="400">
+<img src="https://github.com/user-attachments/assets/963506c8-86d1-42cb-a02e-18e5e3e6634f" alt="代替テキスト" width="400">
 
 >IO Awareness（Input/Output Awareness）は、特にコンピュータサイエンスや機械学習の分野で、データの入出力に関連する効率性を考慮した設計やアルゴリズム。
 たとえば、GPUとメモリ間のデータ転送を最適化することで、計算速度を向上させる技術が含まれます。
