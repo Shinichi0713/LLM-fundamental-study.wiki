@@ -11,6 +11,19 @@ Flash Attentionは計算の内容自体は元のSDPAと同じ。だけど、計�
 > In practice, there is currently absolutely no reason to not use Flash Attention if available. The algorithm gives mathematically the same outputs, and is both faster and more memory-efficient.
 ということで、使える状況であれば使うべき。(出力に変化はないので)
 
+Flash Attentionは、長いSequenceでのTransformer学習ができるようにするという目的で提案された手法で、従来のAttention方法での以下のような問題を解決しようししています。  
+長いSequenceでの学習が難しい
+長い処理のためにBatchSizeを減らすと学習時間が長くなる  
+指摘しているのは、Qeury x Key のマトリクス計算の部分で、N x N サイズの計算の際、GPUでのデータやりとりが上記の問題の原因になっていると説明  
+
+![image](https://github.com/user-attachments/assets/2f0fef02-41b9-482b-9b13-d4a0ac4f8d56)
+この図でいう
+
+
+>IO Awareness（Input/Output Awareness）は、特にコンピュータサイエンスや機械学習の分野で、データの入出力に関連する効率性を考慮した設計やアルゴリズム。
+たとえば、GPUとメモリ間のデータ転送を最適化することで、計算速度を向上させる技術が含まれます。
+
+
 ## attention machanizm
 
 ![image](https://github.com/user-attachments/assets/117c7483-4510-4b2f-a3a7-258fb972c2b0)
