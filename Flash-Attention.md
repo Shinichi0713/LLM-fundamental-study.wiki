@@ -17,7 +17,7 @@ Flash Attentionは、長いSequenceでのTransformer学習ができるように�
 指摘しているのは、Qeury x Key のマトリクス計算の部分で、N x N サイズの計算の際、GPUでのデータやりとりが上記の問題の原因になっていると説明  
 着眼点：IO Awarenessの観点より、GPUとSRAM間のやり取りを加速化することで、計算効率の向上と、高速化を実現する技術。  
 
-<img src="https://github.com/user-attachments/assets/2f0fef02-41b9-482b-9b13-d4a0ac4f8d56" alt="代替テキスト" width="800">
+<img src="https://github.com/user-attachments/assets/2f0fef02-41b9-482b-9b13-d4a0ac4f8d56" alt="代替テキスト" width="600">
 1. Query x KeyとValueの計算を複数のBlockに分割。
 2. 実際の計算処理は速度の速いSRAMで行う。(こういう計算処理をTiling)
 
