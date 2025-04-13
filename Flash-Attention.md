@@ -15,14 +15,17 @@ Flash Attentionは、長いSequenceでのTransformer学習ができるように�
 長いSequenceでの学習が難しい
 長い処理のためにBatchSizeを減らすと学習時間が長くなる  
 指摘しているのは、Qeury x Key のマトリクス計算の部分で、N x N サイズの計算の際、GPUでのデータやりとりが上記の問題の原因になっていると説明  
+着眼点：IO Awarenessの観点より、GPUとSRAM間のやり取りを加速化することで、計算効率の向上と、高速化を実現する技術。  
 
 ![image](https://github.com/user-attachments/assets/2f0fef02-41b9-482b-9b13-d4a0ac4f8d56)
-この図でいう
+1. Query x KeyとValueの計算を複数のBlockに分割。
+2. 実際の計算処理は速度の速いSRAMで行う。(こういう計算処理をTiling)
 
 
 >IO Awareness（Input/Output Awareness）は、特にコンピュータサイエンスや機械学習の分野で、データの入出力に関連する効率性を考慮した設計やアルゴリズム。
 たとえば、GPUとメモリ間のデータ転送を最適化することで、計算速度を向上させる技術が含まれます。
 
+>Tiling：データや画面を効率的に分割して処理する技術を指します。例えば、グラフィックス処理やメモリ管理において、データを小さなブロック（タイル）に分割して処理することで、効率を向上させる手法が「Tiling」として知られています。
 
 ## attention machanizm
 
