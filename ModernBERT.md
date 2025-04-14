@@ -58,6 +58,9 @@ ModernBERTではグローバルアテンション用とローカルアテンシ�
 Transformerでは、入力トークンの順序を考慮せずに学習を行うため、Positional Encodingによりトークンごとに一意の位置ベクトルを割り当て、単語埋め込みと合算する工夫を行っています。  
 一方で、Rotary Positional Encodingは、「RoFormer: Enhanced Transformer with Rotary Position Embedding」という論文で2021年に提案されており、トークンごとに位置ベクトルを追加するのではなく、単語埋め込みに回転を適用するアプローチをとります。  
 
+これにより、モデルは単語同士の関係をより正確に理解出来るようになり、より長いシーケンス長に拡張できるようになる。  
+
+
 >(論文引用) Positional Embeddings We use rotary positional
 embeddings (RoPE) (Su et al., 2024) instead
 of absolute positional embeddings. This choice is
