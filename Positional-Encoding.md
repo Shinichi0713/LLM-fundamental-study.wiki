@@ -20,6 +20,7 @@
 ## Rotary Positional Encoding (RoPE) 
 Transformerモデルにおける位置エンコーディングの一種。   
 相対的な位置関係を示す相対位置エンコーディングを用いた手法。  
+論文：https://arxiv.org/pdf/2104.09864
 
 #### メリット
 1. 長距離依存関係のキャプチャ:  
