@@ -5,6 +5,7 @@ ModernBERTは2018年に発表されたBERTの後継であり、Answer.AIとLight
 [ModernBERT-large](https://huggingface.co/answerdotai/ModernBERT-large)：28層、395億パラメータ
 
 ModernBERTは従来のBERTに比べて高速・高性能で長文処理が可能です。  
+また、扱うことの出来るシーケンス長が8192トークンとなり、文章長さによる制約を受けづらくなった。  
 
 ![image](https://github.com/user-attachments/assets/35054c44-2f64-4070-8b1f-63f9fc443bd7)
 
@@ -18,6 +19,8 @@ ModernBERTの処理速度が高速になった理由として3つの技術。
 - Alternating Attention
 - Flash Attention
 各技術についての説明は以下通り。  
+
+
 
 #### UnpaddingとSequence Packing
 モデルが処理するデータには、通常、ミニバッチ間でシーケンスの長さを揃えるためにパディングトークンと呼ばれる不要なトークンが挿入されます。  
@@ -48,6 +51,21 @@ Flash Attentionは注意機構を計算する際のメモリと計算効率を�
 通常のアテンション計算では膨大なメモリを消費しますが、Flash Attentionはメモリアクセスを最適化し、GPU上で効率的に処理することができます。  
 
 ModernBERTではグローバルアテンション用とローカルアテンション用を採用しており、メモリ使用量を大幅に削減し、計算速度を向上させています。  
+
+## その他プラスに寄与した改良点
+
+### 回転位置埋め込みを採用RoPE
+Transformerでは、入力トークンの順序を考慮せずに学習を行うため、Positional Encodingによりトークンごとに一意の位置ベクトルを割り当て、単語埋め込みと合算する工夫を行っています。  
+一方で、Rotary Positional Encodingは、「RoFormer: Enhanced Transformer with Rotary Position Embedding」という論文で2021年に提案されており、トークンごとに位置ベクトルを追加するのではなく、単語埋め込みに回転を適用するアプローチをとります。  
+
+>(論文引用) Positional Embeddings We use rotary positional
+embeddings (RoPE) (Su et al., 2024) instead
+of absolute positional embeddings. This choice is
+motivated by the proven performance of RoPE in
+short- and long-context language models (Black
+et al., 2022; Dubey et al., 2024; Gemma et al.,
+2024), efficient implementations in most frameworks,
+and ease of context extension.
 
 ## メモ
 #### UnpaddingとSequence Packing
