@@ -67,9 +67,9 @@ RoPEの特性を研究し、相対距離が増加するにつれて減衰する�
 相対的な位置情報で読み解くことが出来るような関係式を導くことで、一意なコンテキスト情報を求めることが出来るという趣旨と判断。→これが本論文の狙い  
 相対位置と、言語の重み関数から一意なコンテキストを読み解くことが出来ることこそ、価値あること。  
 
-回転位置埋め込み表現  
-![image](https://github.com/user-attachments/assets/576e2040-2377-4130-a97f-f5dbb6882a49)  
+__回転位置埋め込み表現__  
+![image](https://github.com/user-attachments/assets/576e2040-2377-4130-a97f-f5dbb6882a49)    
 
-![image](https://github.com/user-attachments/assets/537e2192-5ddb-4a36-9a8a-80499b59cd75)
+![image](https://github.com/user-attachments/assets/537e2192-5ddb-4a36-9a8a-80499b59cd75)  
 
 
