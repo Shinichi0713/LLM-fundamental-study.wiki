@@ -63,4 +63,12 @@ RoPEの特性を研究し、相対距離が増加するにつれて減衰する�
 
 提案したRoFormerを様々な長文ベンチマークデータセットで評価しました。実験の結果、代替案と比較して一貫して優れた性能を達成することが示されました。事前学習済み言語モデルを用いたいくつかの実験結果はGitHubで公開されています: [https://github.com/ZhuiyiTechnology/roformer。](https://github.com/ZhuiyiTechnology/roformer%E3%80%82)
 
+![image](https://github.com/user-attachments/assets/e5b6d332-a492-4659-9e0a-725ebb31a600)
+相対的な位置情報で読み解くことが出来るような関係式を導くことで、一意なコンテキスト情報を求めることが出来るという趣旨と判断。→これが本論文の狙い  
+
+回転位置埋め込み表現  
+![image](https://github.com/user-attachments/assets/576e2040-2377-4130-a97f-f5dbb6882a49)  
+
+![image](https://github.com/user-attachments/assets/537e2192-5ddb-4a36-9a8a-80499b59cd75)
+
 
