@@ -6,8 +6,11 @@
 デメリット: 長距離依存関係をキャプチャするのが難しく、シーケンス長が異なる場合に一般化が難しいことがあります。
 
 数式上は以下であらわされる。  
-![image](https://github.com/user-attachments/assets/be76bbe4-bcae-4afa-846e-1595f7fc5d2a)
-p_{i}:
+![image](https://github.com/user-attachments/assets/be76bbe4-bcae-4afa-846e-1595f7fc5d2a)  
+p_{i}:xiに対応する位置依存のベクトル  
+d次元のベクトルpiの2t番目のベクトルということを意味する。  
+また、奇数と偶数でどちらかパット分かるような対応関係となっている。  
+
 
 
 ## 相対位置エンコーディング (Relative Positional Encoding)
@@ -26,6 +29,15 @@ p_{i}:
 Transformerモデルにおける位置エンコーディングの一種。   
 相対的な位置関係を示す相対位置エンコーディングを用いた手法。  
 論文：https://arxiv.org/pdf/2104.09864
+
+基本的に自己注意機構で構成されている。  
+Transformerモデルは通常、自己注意機構を計算するときに、PEを使っている。  
+![image](https://github.com/user-attachments/assets/fbd1fa1f-a765-4891-b82d-c95990078234)  
+qmknにより、トークンと位置関係で知識の伝達が行われている。  
+相対PEを用いることで、単語の埋め込み表現が、m-nの相対的な位置関係の内積による得られる。  
+![image](https://github.com/user-attachments/assets/3da371a2-b155-433c-bb73-94b979534f6b)  
+fgとfkが先述の関係を遵守するという等価のエンコーディングを見つけることにある。  
+
 
 #### メリット
 1. 長距離依存関係のキャプチャ:  
