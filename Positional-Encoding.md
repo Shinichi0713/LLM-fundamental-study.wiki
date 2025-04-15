@@ -73,3 +73,4 @@ __回転位置埋め込み表現__
 ![image](https://github.com/user-attachments/assets/537e2192-5ddb-4a36-9a8a-80499b59cd75)  
 
 
+
