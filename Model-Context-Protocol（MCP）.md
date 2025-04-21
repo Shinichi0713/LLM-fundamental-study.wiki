@@ -86,3 +86,16 @@ sequenceDiagram
 
 >MCPを利用することでAIとサービスとの連携がかなりしやすくなる。AI同士の情報のやり取りが出来るようになる
 
+## トライアル
+#### VScodeにMCPサーバー組込
+
+参考URL: https://zenn.dev/jetblog/articles/original-mcp-server
+
+UVコマンドインストール
+```
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+
+
+
