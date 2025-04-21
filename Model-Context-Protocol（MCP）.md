@@ -45,5 +45,10 @@ sequenceDiagram
     Server->>Client: リクエストを処理し、結果を返信
 ```
 
-## MCP の主要機能
+## MCPを使える製品の例
+2025年4月時点では、AIチャットやプログラミング支援ツール、クラウドサービスのマネージド機能として提供されています。例えば、次のような製品となります。
+Amazon Bedrock Agents (Inline Agent SDK)　　
+Azure AI Agent Service(プレビュー利用)　　
+Claude Desktop　　
+Cline　　
 
