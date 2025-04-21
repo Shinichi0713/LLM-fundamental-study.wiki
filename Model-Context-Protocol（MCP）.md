@@ -91,9 +91,46 @@ sequenceDiagram
 
 参考URL: https://zenn.dev/jetblog/articles/original-mcp-server
 
-UVコマンドインストール
+__UVコマンドインストール__  
 ```
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+__仮想環境でプロジェクト作成__  
+```python
+# プロジェクトの新規作成
+uv init echo_hello
+cd echo_hello
+
+# Python仮想環境を使用
+uv venv
+.venv\Scripts\activate
+
+# 依存関係をインストールする
+uv add mcp[cli] httpx
+
+# MCPサーバーのソースコード作成
+new-item echo_hello.py
+```
+
+__MCPサーバーをPythonで作成__  
+```python
+from typing import Any
+import httpx
+from mcp.server.fastmcp import FastMCP
+
+# FastMCPサーバーの初期化
+mcp = FastMCP("echo_hello")
+
+# FastMCPサーバーが呼び出された時の処理
+@mcp.tool()
+async def echo_hello(name: str) -> str:
+    # 「コンニチハ、{プロンプトから渡された値}！！！！」と返すだけ
+    return f"コンニチハ, {name}！！！！"
+
+if __name__ == "__main__":
+    # 初期化とサーバー実行
+    mcp.run(transport='stdio')
 ```
 
 
