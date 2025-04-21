@@ -23,4 +23,24 @@ MCP クライアントは、MCP ホスト内に組み込まれたコンポーネ
 #### MCP サーバ
 MCP サーバは、特定のデータソースやツールへのアクセスを提供する軽量サーバです。例えば、ファイルシステム、データベース、API などへのアクセスを提供するサーバがあります。サーバはクライアントからのリクエストを処理し、必要なデータや機能を提供します。
 
+__memo__   
+クライアントはサーバー作成者側が責任持つ感じだろうか。  
+使う側が、MCPに則って活用するのみといいうように認識した。  
+
+### 通信プロトコル
+MCP の通信は、JSON-RPC 2.0 プロトコルに基づいています[[1]](https://zenn.dev/cloud_ace/articles/model-context-protocol#fn-1b73-1)。クライアントとサーバ間の通信は、標準入出力（stdio）または HTTP with Server-Sent Events（SSE）トランスポートを通じて行われます
+
+```mermaid
+sequenceDiagram
+    participant Client
+    participant Server
+
+    Client->>Server: 初期化メッセージを送信
+    Server->>Client: プロトコルバージョンなどの情報を返信
+    Client->>Server: サーバの機能（リソース、ツール、プロンプト）を問い合わせ
+    Server->>Client: 利用可能な機能のリストを返信
+    Client->>Server: 特定の機能を利用するためのリクエストを送信
+    Server->>Client: リクエストを処理し、結果を返信
+```
+
 
