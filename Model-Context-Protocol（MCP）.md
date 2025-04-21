@@ -30,6 +30,8 @@ __memo__
 ### 通信プロトコル
 MCP の通信は、JSON-RPC 2.0 プロトコルに基づいています[[1]](https://zenn.dev/cloud_ace/articles/model-context-protocol#fn-1b73-1)。クライアントとサーバ間の通信は、標準入出力（stdio）または HTTP with Server-Sent Events（SSE）トランスポートを通じて行われます
 
+この標準化された通信プロトコルにより、異なるシステム間でもシームレスな連携が可能になります。
+
 ```mermaid
 sequenceDiagram
     participant Client
@@ -43,4 +45,5 @@ sequenceDiagram
     Server->>Client: リクエストを処理し、結果を返信
 ```
 
+## MCP の主要機能
 
