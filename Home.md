@@ -1,9 +1,9 @@
 Welcome to the llm-trials wiki!
 
 1. トレンド関係
-[AI エージェントとは](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/AI-%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%A8%E3%81%AF)
-[AIエージェント開発](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E9%96%8B%E7%99%BA)
-[Model Context Protocol（MCP）](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/Model-Context-Protocol%EF%BC%88MCP%EF%BC%89)
+[AI エージェントとは](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/AI-%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%A8%E3%81%AF)  
+[AIエージェント開発](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E9%96%8B%E7%99%BA)  
+[Model Context Protocol（MCP）](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/Model-Context-Protocol%EF%BC%88MCP%EF%BC%89)  
 
 2. 基礎技術関係
 [ModernBERT](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/ModernBERT)
