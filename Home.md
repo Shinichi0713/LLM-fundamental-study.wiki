@@ -12,9 +12,9 @@ Welcome to the llm-trials wiki!
 [マルチヘッドアテンション](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/%E3%83%9E%E3%83%AB%E3%83%81%E3%83%98%E3%83%83%E3%83%89%E3%82%A2%E3%83%86%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3)  
 [Flash Attention](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/Flash-Attention)  
 [MLOpsMLOps（Machine Learning Operations）](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/MLOpsMLOps%EF%BC%88Machine-Learning-Operations%EF%BC%89)  
-[拡散モデル](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/%E6%8B%A1%E6%95%A3%E3%83%A2%E3%83%87%E3%83%AB)
-[知識蒸留とは](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/%E7%9F%A5%E8%AD%98%E8%92%B8%E7%95%99%E3%81%A8%E3%81%AF)
-[transformerのエンコーダ](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/transformer%E3%81%AE%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80)
+[拡散モデル](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/%E6%8B%A1%E6%95%A3%E3%83%A2%E3%83%87%E3%83%AB)  
+[知識蒸留とは](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/%E7%9F%A5%E8%AD%98%E8%92%B8%E7%95%99%E3%81%A8%E3%81%AF)  
+[transformerのエンコーダ](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/transformer%E3%81%AE%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80)  
 
 3. 基礎知識  
 [End‐to‐Endモデル](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/End%E2%80%90to%E2%80%90End%E3%83%A2%E3%83%87%E3%83%AB)  
