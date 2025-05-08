@@ -123,5 +123,8 @@ AI Agentの評価と向き合う
 
 Langfuse + Mastraでトレーシングする。
 
+最終出力だけでなくLAAJでオンライン評価し、カスタムスコアとして保存。  
+
+<span font>※Agentic Ragが自作AI Agentを行う上でおススメ</span>
 
 
