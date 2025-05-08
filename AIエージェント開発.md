@@ -73,9 +73,38 @@ slackがtrigger→EC2で実行→lambdaのツールを実行
 
 ### ペアーズにおける評価ドリブンなAIエージェント開発
 話者：ML Ops Engineer  
+〇AIエージェント現状
+AI workflow / AI agentの用途  
+障害対応の報告書、社内情報の検索  
+AI エージェント：支援の話
+
+〇AI Agentの違い
+システムに求められる予測可能性によって、どの程度自律性を持たせることが出来るかによってきます。  
+![image](https://github.com/user-attachments/assets/f7c9e1ba-e90f-4335-bb9e-1575a0c2cc7f)
+
+MCPによって、AIがファイルシステムへの操作を行うことが出来るようになる。  
+![image](https://github.com/user-attachments/assets/ab3acd08-a8f1-4956-95c4-3eec756b62ea)
+
+LLM Opsの難しさ
+![image](https://github.com/user-attachments/assets/8ae6ecf1-fe3c-46b2-bdf8-bab3d97d634a)
+
+LLMの課題
+- 出力評価
+- 従来のMLOps手法が通用しない
+- モデル/プロンプトの出力精度低下
+
+LLMOpsの難しさ
+AI Agent時代により、更に課題が出てきた
+
+ペアーズで利用しているMCP KB Retriever Tool  
+![image](https://github.com/user-attachments/assets/8ae6ecf1-fe3c-46b2-bdf8-bab3d97d634a)
+
+RAGは準備、クエリ、検索、後処理で改善のアプローチがある。  
+![image](https://github.com/user-attachments/assets/3bfd51c6-f171-4151-9fe2-e19c71131235)
+
+オフライン評価のプロセス  
+![image](https://github.com/user-attachments/assets/fc526cf2-9f58-48f5-872a-943b110e7b2f)
 
 
-
-
-
+![image](https://github.com/user-attachments/assets/2a28ffed-1d4b-4b3a-bf3e-d260171a5424)
 
