@@ -20,6 +20,7 @@ Multi-Agent Orchestratorは、AWS Lambdaやローカル環境、または他の�
 * 事前に構築されたエージェントと分類子
 
 ## AWS bedrock
+### AIエージェント導入の現状
 〇AIエージェント開発の現状
 マネジドサービスを使ったエージェントサービスが作成出来る。
 
@@ -38,5 +39,38 @@ OSSやbedrockを使ってAIエージェントをつくることが出来る。
 KPIは計測のみで対応までを指示するものではない。  
 実績が出ている事例をもとにゴールを共有。  
 ML Enablement Workdhopによるチームの組成。  
+
+〇広めるフェーズのチェック
+AIエージェントの導入は長期的。
+
+![image](https://github.com/user-attachments/assets/637f7297-42b3-4118-807c-4693f5c82ac3)
+
+サマリ
+1. AIエージェントの取り組みは今後10年にわたって続く
+2. 生成AIの活用は試す、任せる、広めるの3Step
+3. 各ステップの良くある課題を解決するサービス
+重要なことは、AIエージェントに取り組んでから、継続出来た人が勝者になる。
+そのためには、リスクを分かっている、効果を計測する。
+
+### Weights&Biasesの仕事を楽にするAI Agent開発
+自分の仕事を楽にするためのAIエージェントを扱っている。  
+
+情報をコピーして移す。
+
+![image](https://github.com/user-attachments/assets/3d9a703d-e1f4-4a30-b74e-0754149e51c7)
+英語文を日本語にして変換する。
+
+開発はamazon bedrock Agent
+![image](https://github.com/user-attachments/assets/7ad4d8fc-3873-4d31-bc7f-b027c9885b46)
+slackがtrigger→EC2で実行→lambdaのツールを実行
+
+**FC Agent開発の流れとポイント**
+
+![image](https://github.com/user-attachments/assets/1b8b8c13-bb71-4db3-9962-4ecb2732c563)
+
+プロンプトをアップデートして、自分たちの中でプロンプトをアップデートする仕組み。
+![image](https://github.com/user-attachments/assets/7fb04962-4fe1-4640-b4dc-31e604368c5c)
+
+
 
 
