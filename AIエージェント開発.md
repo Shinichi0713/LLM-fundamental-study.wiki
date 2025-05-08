@@ -121,6 +121,7 @@ AI Agentの評価と向き合う
 
 ![image](https://github.com/user-attachments/assets/0894b5f0-8a70-4985-a0c0-5a3780ccecbd)
 
+Langfuse + Mastraでトレーシングする。
 
 
 
