@@ -35,3 +35,8 @@ OSSやbedrockを使ってAIエージェントをつくることが出来る。
 以下のような環境化では、リスクを監視する必要がある。  
 ![image](https://github.com/user-attachments/assets/551393ca-3dbf-4fe7-9cf9-0d80252adf31)
 
+KPIは計測のみで対応までを指示するものではない。  
+実績が出ている事例をもとにゴールを共有。  
+ML Enablement Workdhopによるチームの組成。  
+
+
