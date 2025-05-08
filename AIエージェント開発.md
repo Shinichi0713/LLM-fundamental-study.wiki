@@ -71,6 +71,11 @@ slackがtrigger→EC2で実行→lambdaのツールを実行
 プロンプトをアップデートして、自分たちの中でプロンプトをアップデートする仕組み。
 ![image](https://github.com/user-attachments/assets/7fb04962-4fe1-4640-b4dc-31e604368c5c)
 
+### ペアーズにおける評価ドリブンなAIエージェント開発
+話者：ML Ops Engineer  
+
+
+
 
 
 
