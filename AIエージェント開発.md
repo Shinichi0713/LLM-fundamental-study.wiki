@@ -108,3 +108,19 @@ RAGは準備、クエリ、検索、後処理で改善のアプローチがあ�
 
 ![image](https://github.com/user-attachments/assets/2a28ffed-1d4b-4b3a-bf3e-d260171a5424)
 
+AI Agentの評価
+評価法が先に確立されるべき。  
+Ragasで評価、レバレージでアノテーション。  
+
+LLMAs a Judgeでオンライン評価。
+評価の性能と、判断の性能は同一モデルでも異なる。
+
+AI Agentの評価と向き合う
+
+![image](https://github.com/user-attachments/assets/db543478-8cb3-4345-b80e-7add75acbeb8)
+
+![image](https://github.com/user-attachments/assets/0894b5f0-8a70-4985-a0c0-5a3780ccecbd)
+
+
+
+
