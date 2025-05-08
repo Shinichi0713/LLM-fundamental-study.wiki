@@ -18,3 +18,20 @@ Multi-Agent Orchestratorは、ユーザー入力の内容と会話のコンテ�
 * ユニバーサルデプロイメント
 Multi-Agent Orchestratorは、AWS Lambdaやローカル環境、または他のクラウドプラットフォームなど、任意の環境で実行できます。
 * 事前に構築されたエージェントと分類子
+
+## AWS bedrock
+〇AIエージェント開発の現状
+マネジドサービスを使ったエージェントサービスが作成出来る。
+
+![image](https://github.com/user-attachments/assets/0b0ee787-6fc1-4c96-b5cd-67547dcb6715)
+
+OSSやbedrockを使ってAIエージェントをつくることが出来る。
+
+〇リスクを計測する必要性  
+- AIチャットボットの誤解答は企業が責任を負う。  
+- マクドナルドは注文がAIによって、間違ってオーダーをとっていた。  
+![image](https://github.com/user-attachments/assets/d9ea32c5-6aa5-4bdf-badd-91ea534fe2e6)
+
+以下のような環境化では、リスクを監視する必要がある。  
+![image](https://github.com/user-attachments/assets/551393ca-3dbf-4fe7-9cf9-0d80252adf31)
+
