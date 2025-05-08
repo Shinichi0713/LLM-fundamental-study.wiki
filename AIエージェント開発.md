@@ -127,4 +127,29 @@ Langfuse + Mastraでトレーシングする。
 
 <span style="color: blue;">※Agentic Ragが自作AI Agentを行う上でおススメ</span>
 
+### AI coding Agentの効果検証
+TIS株式会社  
+〇AI coding Agentとは？
+AIがコード自動生成、保管、デバッグ、ドキュメント作成を支援するツール  
+github copilot、Cursorなど
+
+〇Cline  
+bedrockの組合せは利用のハードルが低い。  
+![image](https://github.com/user-attachments/assets/199a613e-f208-457d-9f32-ed4216d21916)
+
+チャットに指示を出すとアプリケーションが完成する  
+自然言語で指示する。  
+AIが即時にコードを提案。  
+→エンジニアの役割が、AIに意図を正確に伝える仕事になる可能性がある。  
+指示を以下に言語化するかということが重要となる。  
+
+〇MCPサーバー
+AWSドキュメンテーションサーバー：何かあるたびにAWSドキュメントを参照することが出来る   
+コーディング規約を守らせるということが重要となる→clinerulesなるドキュメントを記載すると実施出来る。  
+![image](https://github.com/user-attachments/assets/b0fcbd61-00c4-4bd4-ada4-fc55dfae2235)
+
+メモリバンク：あるタスクで使ったメモリを他のタスクで使うことが出来るようになる。  
+![image](https://github.com/user-attachments/assets/abcd7de5-34d9-4085-98a9-4815561acdbb)
+
+
 
