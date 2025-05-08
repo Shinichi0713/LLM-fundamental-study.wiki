@@ -174,7 +174,8 @@ AWSドキュメンテーションサーバー：何かあるたびにAWSドキ�
 ![image](https://github.com/user-attachments/assets/8847d18e-9e17-4906-8198-045a3f2988bc)
 
 〇Amazon Q Developer CLI Agent
-AWSを直接参照するタスクに簡単に対応することが出来る
+AWSを直接参照するタスクに簡単に対応することが出来る  
+![image](https://github.com/user-attachments/assets/7749e63c-6892-46bb-a626-e91c43879eae)
 
-
+環境情報を参考にしながら、CLI用の構成図を作成することが出来る。
 
