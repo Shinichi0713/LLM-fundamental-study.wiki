@@ -15,6 +15,7 @@ Welcome to the llm-trials wiki!
 [拡散モデル](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/%E6%8B%A1%E6%95%A3%E3%83%A2%E3%83%87%E3%83%AB)  
 [知識蒸留とは](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/%E7%9F%A5%E8%AD%98%E8%92%B8%E7%95%99%E3%81%A8%E3%81%AF)  
 [transformerのエンコーダ](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/transformer%E3%81%AE%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80)  
+[MLPとは](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/MLP%E3%81%A8%E3%81%AF)
 
 3. 基礎知識  
 [End‐to‐Endモデル](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/End%E2%80%90to%E2%80%90End%E3%83%A2%E3%83%87%E3%83%AB)  
