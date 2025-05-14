@@ -21,3 +21,4 @@ Welcome to the llm-trials wiki!
 3. 基礎知識  
 [End‐to‐Endモデル](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/End%E2%80%90to%E2%80%90End%E3%83%A2%E3%83%87%E3%83%AB)  
 [エンベディングモデルの精度](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/%E3%82%A8%E3%83%B3%E3%83%99%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E7%B2%BE%E5%BA%A6)  
+[torchの関数について](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/torch%E3%81%AE%E9%96%A2%E6%95%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
