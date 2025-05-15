@@ -115,7 +115,7 @@ def test(model, data):
     output = model(data)
     # ここでは勾配計算が行われない
     return output
-
+```
 
 - 上記のような関数では、**計算グラフが作られない**ため、`loss.backward()`などを呼んでもエラーになります。
 
