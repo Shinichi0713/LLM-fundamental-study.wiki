@@ -17,6 +17,7 @@ Welcome to the llm-trials wiki!
 [transformerのエンコーダ](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/transformer%E3%81%AE%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80)  
 [MLPとは](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/MLP%E3%81%A8%E3%81%AF)  
 [ロス関数](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/%E3%83%AD%E3%82%B9%E9%96%A2%E6%95%B0)  
+[複数モデルを結合したモデルから、単体モデルを抽出する](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/%E8%A4%87%E6%95%B0%E3%83%A2%E3%83%87%E3%83%AB%E3%82%92%E7%B5%90%E5%90%88%E3%81%97%E3%81%9F%E3%83%A2%E3%83%87%E3%83%AB%E3%81%8B%E3%82%89%E3%80%81%E5%8D%98%E4%BD%93%E3%83%A2%E3%83%87%E3%83%AB%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B)
 
 3. 基礎知識  
 [End‐to‐Endモデル](https://github.com/Shinichi0713/LLM-fundamental-study/wiki/End%E2%80%90to%E2%80%90End%E3%83%A2%E3%83%87%E3%83%AB)  
